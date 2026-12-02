@@ -1,127 +1,21 @@
-<p align="center">
-  <img width="950" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif">
-</p>
+# Athul Binu
 
-<h1 align="center">Hi, I'm Athul Binu 👋</h1>
+**Senior Backend Engineer & Software Team Lead**
 
-<p align="center">
-  <b>Software Team Lead | Backend Engineer | Python • Django • FastAPI • AI Systems</b>
-</p>
+I lead a team of three backend developers and build Python services with Django REST Framework and FastAPI. My work includes background processing with Celery and Redis, multi-tenant authentication with Keycloak, and real-time updates over WebSockets. I also review code and mentor developers on the team.
 
-<p align="center">
-Building scalable backend systems, real-time platforms, and AI-powered applications.
-</p>
+## Selected work
 
----
+- **Fleet management.** Integrated JT808 GPS devices and used Tile38 for geospatial indexing. Streamed live vehicle positions with Redis Streams and WebSockets for visualization in OpenStreetMap.
+- **Learning management.** Built backend services for course management, assessments, and learner progress. Added semantic course search using embeddings and automated workflows with n8n.
+- **Event recommendations.** Built a LangGraph workflow that extracts keywords, ranks events using embedding similarity, and stores recommendations with an optional human review step.
+- **Streaming operations.** Built backend services that use Prometheus metrics to monitor transcoding pipelines and worker activity.
 
-## About Me
+## Core technologies
 
-I'm a Software Team Lead with nearly two years of professional experience designing and building scalable backend systems, enterprise applications, and AI-enabled platforms.
+- **Backend and data** · Python, Django REST Framework, FastAPI, PostgreSQL, Redis
+- **Background jobs and live updates** · Celery, Redis Streams, WebSockets
+- **Identity and operations** · Keycloak, OAuth 2.0, Docker, Linux, Prometheus
+- **AI workflows** · LangGraph, retrieval-augmented generation (RAG), n8n
 
-My work primarily focuses on **Python**, **Django REST Framework**, **FastAPI**, distributed backend services, asynchronous processing, and real-time communication. I enjoy solving backend engineering challenges involving system design, platform architecture, and AI workflow orchestration.
-
----
-
-## Currently Working On
-
-- Backend architecture using Django REST Framework & FastAPI
-- AI workflows with LangGraph, RAG and n8n
-- Real-time systems using WebSockets & Redis Streams
-- Distributed backend services
-- Platform engineering & cloud-native technologies
-
----
-
-# Featured Projects
-
-### 🚚 Fleet Management Platform
-
-Enterprise fleet management platform supporting vehicle and driver management, GPS tracking, operational reporting, and route visualization.
-
-**Technologies**
-
-`Django` • `Java` • `Tile38` • `Redis Streams` • `WebSockets` • `JT808` • `OpenStreetMap`
-
----
-
-### 🎓 Learning Management System (LMS)
-
-Built backend services for course management, assessments, learner progress tracking, semantic course search using Retrieval-Augmented Generation (RAG), and workflow automation with n8n.
-
-**Technologies**
-
-`Django REST Framework` • `FastAPI` • `PostgreSQL` • `RAG` • `n8n`
-
----
-
-### 🤖 AI Event Recommendation Platform
-
-Implemented LangGraph StateGraph workflows for personalized event recommendations using OpenAI embeddings, semantic similarity search, and optional human review.
-
-**Technologies**
-
-`LangGraph` • `LangChain` • `OpenAI` • `Python`
-
----
-
-### 📺 Streaming Service Management Dashboard
-
-Developed backend services to monitor streaming infrastructure, transcoding pipelines, and operational metrics using Prometheus.
-
-**Technologies**
-
-`Django` • `Prometheus` • `PostgreSQL`
-
----
-
-# Tech Stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### Backend
-
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
-
-### Databases & Messaging
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-D82C20?style=for-the-badge&logo=redis)
-
-### AI & Automation
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-4B5563?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n)
-
-### DevOps & Infrastructure
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry)
-
----
-
-
-## Connect With Me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/athul-binu/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:athul25b@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
-
----
-
-![](https://komarev.com/ghpvc/?username=Athul-Binu&color=blueviolet)
+[LinkedIn](https://www.linkedin.com/in/athul-binu/) · [Email](mailto:athul25b@gmail.com)
